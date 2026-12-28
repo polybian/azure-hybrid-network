@@ -1,6 +1,6 @@
 # Azure Hybrid Network: Site-to-Site VPN Design
 
-A production-grade hybrid network design: an on-premises network (home infrastructure or branch-office
+A hybrid network design, compiled locally and not deployed: an on-premises network (branch-office
 router) connected over an IPsec/IKEv2 site-to-site tunnel to an Azure virtual
 network, with a classic three-tier layout, dedicated gateway subnet, an app
 subnet and a data subnet, each protected by an explicit allow-list NSG. The
